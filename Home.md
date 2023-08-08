@@ -1,3 +1,20 @@
+
+shiny::runApp()
+Loading required package: shiny
+Error in parse(file, keep.source = FALSE, srcfile = src, encoding = enc) : 
+  /mnt/app.R:760:1: unexpected symbol
+759: 
+760: shinyApp
+     ^
+Error in sourceUTF8(fullpath, envir = new.env(parent = sharedEnv)) : 
+  Error sourcing /mnt/app.R
+
+
+
+
+
+
+
 server <- function(input, output, session) {
 
     # ... [Your other server code here] ...
